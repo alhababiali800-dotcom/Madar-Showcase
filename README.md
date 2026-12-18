@@ -20,7 +20,23 @@ C# · .NET · WPF · SQLite
 
 ## Project gallery
 
-Screenshots and demonstrations will be added after review. No simulated screenshots are presented as actual application interfaces.
+Original project images previously shared on LinkedIn. All customer, transaction, and business records displayed in the application screenshots are demonstration data.
+
+### Point of sale
+
+![Point of sale](./point-of-sale.jpg)
+
+### Purchases
+
+![Purchases](./purchases.jpg)
+
+### English home
+
+![English home](./home-english.jpg)
+
+### Arabic home
+
+![Arabic home](./home-arabic.jpg)
 
 ## About this repository
 
